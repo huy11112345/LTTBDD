@@ -1,0 +1,36 @@
+{
+  "_comment": "Thay the file nay bang google-services.json tai tu Firebase Console khi ket noi project that",
+  "project_info": {
+    "project_number": "123456789012",
+    "firebase_url": "https://uth-todo-firebase-default-rtdb.firebaseio.com",
+    "project_id": "uth-todo-firebase",
+    "storage_bucket": "uth-todo-firebase.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef1234567890",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123456789012-uthdemoclient.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDemoPlaceholderKeyForUthProject00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
